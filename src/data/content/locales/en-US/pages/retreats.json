@@ -6,9 +6,6 @@
   "headingSecond": "quiet reflection.",
   "introduction": "We are planning a retreat program rooted in the Theravada Buddhist tradition. The dates below are sample proposals for review.",
   "scheduleEyebrow": "A sample two-month view",
-  "scheduleHeading": "Upcoming retreats",
-  "scheduleLabel": "Tentative dates",
-  "scheduleIntroduction": "The draft plan shows one short and one long retreat each month. All dates and event details below are illustrative and have not been confirmed.",
   "retreatPrefix": "Proposed",
   "months": [
     {
@@ -26,7 +23,6 @@
       ]
     }
   ],
-  "scheduleNote": "Sample schedule only. Frequency, dates, capacity, accommodations, meals, fees, and program details remain undecided.",
   "registration": {
     "eyebrow": "Interested in attending?",
     "heading": "Join us for a retreat.",

@@ -10,8 +10,7 @@ const registrationEmail = `mailto:${site.contact.email}?subject=${encodeURICompo
   <section class="page-hero"><FloralAccent /><p class="eyebrow">{retreats.eyebrow}</p><h1>{retreats.headingFirst}<br /><em>{retreats.headingSecond}</em></h1><p>{retreats.introduction}</p></section>
 
   <section class="section-wrap retreat-page-section">
-    <div class="section-title-row"><div><p class="eyebrow">{retreats.scheduleEyebrow}</p><h2>{retreats.scheduleHeading}</h2></div><span class="soft-label">{retreats.scheduleLabel}</span></div>
-    <p class="retreat-lead">{retreats.scheduleIntroduction}</p>
+    <p class="eyebrow">{retreats.scheduleEyebrow}</p>
     {retreats.months.map((month) => <section class="retreat-month" aria-labelledby={`month-${month.name.replaceAll(' ', '-')}`}>
       <h3 id={`month-${month.name.replaceAll(' ', '-')}`}>{month.name}</h3>
       <div class="upcoming-retreats">{month.retreats.map((retreat) => <article class="upcoming-retreat-card">
@@ -21,7 +20,6 @@ const registrationEmail = `mailto:${site.contact.email}?subject=${encodeURICompo
         <p class="retreat-card-note">{retreat.note}</p>
       </article>)}</div>
     </section>)}
-    <p class="placeholder-note">{retreats.scheduleNote}</p>
   </section>
 
   <section class="retreat-banner" style={`--retreat-image: url('${withBase('/images/retreat-grounds.jpg')}')`}><div class="section-wrap retreat-inner"><div><p class="eyebrow">{retreats.registration.eyebrow}</p><h2>{retreats.registration.heading}</h2><p>{retreats.registration.text}</p></div><a class="button button-light" href={registrationEmail}>{retreats.registration.link} <span aria-hidden="true">↗</span></a></div></section>
