@@ -10,7 +10,7 @@ const { pages: { home } } = getContent();
       <p class="eyebrow">{home.hero.eyebrow}</p>
       <h1>{home.hero.headingFirst}<br /><em>{home.hero.headingSecond}</em></h1>
       <p class="hero-intro">{home.hero.introduction}</p>
-      <div class="hero-actions"><a class="button button-dark" href={withBase('/retreats')}>{home.hero.retreatLink} <span aria-hidden="true">→</span></a><a class="text-link" href={withBase('/about')}>{home.hero.aboutLink}</a></div>
+      <div class="hero-actions"><a class="button button-dark hero-primary" href={withBase('/retreats')}>{home.hero.retreatLink} <span aria-hidden="true">→</span></a><a class="text-link" href={withBase('/about')}>{home.hero.aboutLink}</a></div>
     </div>
     <div class="hero-art">
       <img class="hero-photo" src={withBase('/images/center-entrance.jpg')} alt={home.hero.entranceAlt} fetchpriority="high" />
@@ -28,12 +28,6 @@ const { pages: { home } } = getContent();
     <figure class="showcase-image showcase-shrine"><img src={withBase('/images/shrine-flowers.jpg')} alt={home.showcase.shrineAlt} loading="lazy" /></figure>
     <figure class="showcase-image showcase-woods"><img src={withBase('/images/garden-trees.jpg')} alt={home.showcase.gardenAlt} loading="lazy" /></figure>
   </section>
-
-  <section class="three-cards retreat-options section-wrap" aria-label={home.retreatOptions.ariaLabel}>
-    {home.retreatOptions.items.map((item) => <article class="feature-card"><span class="card-icon">{item.icon}</span><span class="card-kicker">{item.kicker}</span><h3>{item.title}</h3><p>{item.text}</p><a class="card-arrow" href={withBase('/retreats')}>{item.link}&nbsp; →</a></article>)}
-  </section>
-
-  <section class="support-strip section-wrap"><div><p class="eyebrow">{home.faqCallout.eyebrow}</p><h2>{home.faqCallout.heading}</h2><p>{home.faqCallout.text}</p></div><a class="button button-outline" href={withBase('/faq')}>{home.faqCallout.link} <span aria-hidden="true">→</span></a></section>
 
   <section class="quote-band"><p class="eyebrow">{home.statement.eyebrow}</p><h2>{home.statement.text}</h2></section>
 </BaseLayout>

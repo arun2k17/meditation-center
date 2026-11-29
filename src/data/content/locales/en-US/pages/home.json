@@ -22,21 +22,8 @@
     "shrineAlt": "A Buddha statue and flower offerings at the center",
     "gardenAlt": "Mature trees on the center grounds"
   },
-  "retreatOptions": {
-    "ariaLabel": "Retreat formats under consideration",
-    "items": [
-      { "icon": "◌", "kicker": "Format under consideration", "title": "Short retreat", "text": "A retreat of around three days is one option being explored. Dates and details are not confirmed.", "link": "Retreat information" },
-      { "icon": "❋", "kicker": "Format under consideration", "title": "Long retreat", "text": "A retreat of around five days is also being considered. Dates and details are not confirmed.", "link": "Retreat information" }
-    ]
-  },
   "statement": {
     "eyebrow": "Our location",
     "text": "Ferndale, Washington"
-  },
-  "faqCallout": {
-    "eyebrow": "Planning a retreat visit?",
-    "heading": "Questions are welcome.",
-    "text": "Read the retreat FAQ or contact the center for general information.",
-    "link": "Read retreat FAQ"
   }
 }
