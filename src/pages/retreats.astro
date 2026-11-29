@@ -10,7 +10,7 @@ const registrationEmail = `mailto:${site.contact.email}?subject=${encodeURICompo
   <section class="page-hero"><FloralAccent /><p class="eyebrow">{retreats.eyebrow}</p><h1>{retreats.headingFirst}<br /><em>{retreats.headingSecond}</em></h1><p>{retreats.introduction}</p></section>
 
   <section class="section-wrap retreat-page-section">
-    <p class="eyebrow">{retreats.scheduleEyebrow}</p>
+    <div class="section-title-row"><h2>{retreats.scheduleEyebrow}</h2></div>
     {retreats.months.map((month) => <section class="retreat-month" aria-labelledby={`month-${month.name.replaceAll(' ', '-')}`}>
       <h3 id={`month-${month.name.replaceAll(' ', '-')}`}>{month.name}</h3>
       <div class="upcoming-retreats">{month.retreats.map((retreat) => <article class="upcoming-retreat-card">
