@@ -3,9 +3,9 @@
   "name": "Northwest Meditation Center",
   "brandPrimary": "Northwest",
   "brandSecondary": "Meditation Center",
-  "description": "A registered nonprofit in Bellingham, Washington, supporting wisdom and the study and practice of Theravada meditation.",
-  "tagline": "We are a registered non-profit organization, established to support the spiritual practice of wisdom, and promote the study and practice of Theravada meditation. We use the Practical Approach to help with creating a sustainable personal transformation.",
-  "location": { "city": "Bellingham", "region": "Washington", "regionCode": "WA", "countryCode": "US" },
+  "description": "A registered non-profit organization in Ferndale, Washington, supporting wisdom and the study and practice of Theravada meditation.",
+  "tagline": "Northwest Meditation Center is a registered non-profit organization in Ferndale, Washington that welcomes people of all nationalities, languages, and social backgrounds who are committed to spiritual development, enabling them to live with mindful awareness amid the turbulent currents of the modern world and ultimately attain liberation from suffering through the Buddhist path of Magga (Path), Phala (Fruition), and Nibbana (Liberation).",
+  "location": { "city": "Ferndale", "region": "Washington", "regionCode": "WA", "countryCode": "US" },
   "contact": {
     "email": "nwmeditationcenter@gmail.com",
     "phone": "(425) 773-1789",

@@ -1,29 +1,26 @@
 {
   "title": "Northwest Meditation Center",
-  "description": "A registered nonprofit in Bellingham, Washington, supporting wisdom and the study and practice of Theravada meditation.",
+  "description": "A registered non-profit organization in Ferndale, Washington, supporting wisdom and the study and practice of Theravada meditation.",
   "hero": {
-    "eyebrow": "Theravada meditation · Bellingham, Washington",
+    "eyebrow": "Theravada meditation · Ferndale, Washington",
     "headingFirst": "A practical path to",
     "headingSecond": "lasting change.",
     "introduction": "We support the spiritual practice of wisdom and the study and practice of Theravada meditation.",
     "retreatLink": "Explore retreats",
     "aboutLink": "About the center",
-    "nextRetreatLabel": "Next proposed retreat",
-    "nextRetreatDate": "Dec 4–6, 2026 · about 3 days",
-    "nextRetreatAriaLabel": "See retreat information",
     "entranceAlt": "The Northwest Meditation Center entrance, framed by trees and gardens",
-    "caption": "Northwest Meditation Center · Bellingham, WA"
+    "caption": "Northwest Meditation Center · Ferndale, WA"
   },
   "welcome": {
     "eyebrow": "A welcoming community",
     "heading": "Take time to step away.",
-    "text": "We are a registered nonprofit organization established to support the spiritual practice of wisdom and promote Theravada meditation. Our Practical Approach helps create sustainable personal transformation."
+    "text": "We welcome people of all nationalities, languages, and social backgrounds who are committed to spiritual development, mindful awareness, and liberation from suffering through the Buddhist path."
   },
   "showcase": {
     "ariaLabel": "The center and its grounds",
     "eyebrow": "A place to practice",
     "heading": "Rooted in the Pacific Northwest.",
-    "text": "Our center is in Bellingham, Washington. Learn about the center, the teachings, and upcoming retreats.",
+    "text": "Our center is in Ferndale, Washington. Learn about the center, the teachings, and upcoming retreats.",
     "link": "Discover the center",
     "groundsAlt": "A view of the center and its tree-lined grounds",
     "shrineAlt": "A Buddha statue and flower offerings at the center",
@@ -37,8 +34,8 @@
     ]
   },
   "statement": {
-    "eyebrow": "Retreat details in development",
-    "text": "Dates, arrangements, and program information will be shared here."
+    "eyebrow": "Our location",
+    "text": "Northwest Meditation Center is located in Ferndale, Washington."
   },
   "faqCallout": {
     "eyebrow": "Planning a retreat visit?",

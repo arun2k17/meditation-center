@@ -32,8 +32,8 @@ The global styles live in `src/styles/global.css`. The shared floral line accent
 **Order from top to bottom**
 
 1. **Page hero** (`.page-hero`) — centered location eyebrow, two-line headline, floral linework, and brief introduction.
-2. **Center purpose** (`.content-grid`) — left-side heading paired with right-side text describing the nonprofit, Theravada practice, and Practical Approach.
-3. **Teachers and board** (`.people-section`, `.people-grid`) — three profile cards with a portrait area, role, name, and short biography.
+2. **Center purpose** (`.content-grid`) — left-side heading paired with the center’s nonprofit, Theravada, mindful-awareness, and liberation statement.
+3. **Teacher guidance** (`.people-section`) — a short statement about the resident Vipassana teacher’s experience and Samatha/Vipassana instruction.
 
 **Good references for change requests:** “About hero,” “center purpose text,” or a specific teacher/board profile card. Page file: `src/pages/about.astro`.
 
@@ -62,7 +62,7 @@ The global styles live in `src/styles/global.css`. The shared floral line accent
 **Order from top to bottom**
 
 1. **Page hero** (`.page-hero`) — centered contact heading, brief invitation, and floral linework.
-2. **Two contact panels** (`.visit-grid`) — left: Bellingham location and center entrance photo; right: email, phone, Facebook link, and retreat contact note.
+2. **Two contact panels** (`.visit-grid`) — left: Ferndale location and center entrance photo; right: email, phone, Facebook link, and retreat contact note.
 
 **Good references for change requests:** “Contact hero,” “location panel/photo,” “email and phone block,” or “Facebook link.” Page file: `src/pages/contact.astro`.
 

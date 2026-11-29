@@ -1,21 +1,15 @@
 {
   "title": "About | Northwest Meditation Center",
-  "eyebrow": "Bellingham, Washington",
+  "eyebrow": "Ferndale, Washington",
   "headingFirst": "A path walked",
   "headingSecond": "together.",
-  "introduction": "Supporting the spiritual practice of wisdom through Theravada meditation and the Practical Approach.",
-  "purposeEyebrow": "Our intention",
-  "purposeHeading": "Wisdom for a sustainable life.",
+  "introduction": "A welcoming Theravada Buddhist center supporting spiritual development and mindful awareness.",
+  "purposeEyebrow": "About the meditation center",
+  "purposeHeading": "A path toward liberation.",
   "purposeParagraphs": [
-    "Northwest Meditation Center is a registered nonprofit organization in Bellingham, Washington. We support the spiritual practice of wisdom and promote the study and practice of Theravada meditation.",
-    "We use the Practical Approach to help create sustainable personal transformation."
+    "Northwest Meditation Center is a registered non-profit organization in Ferndale, Washington that welcomes people of all nationalities, languages, and social backgrounds who are committed to spiritual development, enabling them to live with mindful awareness amid the turbulent currents of the modern world and ultimately attain liberation from suffering through the Buddhist path of Magga (Path), Phala (Fruition), and Nibbana (Liberation)."
   ],
-  "peopleEyebrow": "Guidance & care",
-  "peopleHeading": "Our teachers and board",
-  "people": [
-    { "role": "Resident teacher", "name": "Ven. Sumanā", "biography": "Supports the center’s retreat program and shares Dhamma reflections.", "symbol": "☼" },
-    { "role": "Visiting teacher", "name": "Ven. Ānanda", "biography": "Shares teachings from the Theravada tradition.", "symbol": "❋" },
-    { "role": "Board chair", "name": "Maya Chen", "biography": "Helps care for the center and its community programs.", "symbol": "◌" }
-  ],
-  "peopleNote": "Sample names and biographies—replace with approved center information."
+  "teacherEyebrow": "Teacher guidance",
+  "teacherHeading": "Experienced Vipassana guidance.",
+  "teacherParagraph": "The Center provides guidance under the supervision of a resident Vipassana teacher with many years of experience in meditation practice and in teaching both Samatha (concentration meditation) and Vipassana (insight meditation)."
 }
