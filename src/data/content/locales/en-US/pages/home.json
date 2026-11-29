@@ -1,0 +1,49 @@
+{
+  "title": "Northwest Meditation Center",
+  "description": "A registered nonprofit in Bellingham, Washington, supporting wisdom and the study and practice of Theravada meditation.",
+  "hero": {
+    "eyebrow": "Theravada meditation · Bellingham, Washington",
+    "headingFirst": "A practical path to",
+    "headingSecond": "lasting change.",
+    "introduction": "We support the spiritual practice of wisdom and the study and practice of Theravada meditation.",
+    "retreatLink": "Explore retreats",
+    "aboutLink": "About the center",
+    "nextRetreatLabel": "Next proposed retreat",
+    "nextRetreatDate": "Dec 4–6, 2026 · about 3 days",
+    "nextRetreatAriaLabel": "See retreat information",
+    "entranceAlt": "The Northwest Meditation Center entrance, framed by trees and gardens",
+    "caption": "Northwest Meditation Center · Bellingham, WA"
+  },
+  "welcome": {
+    "eyebrow": "A welcoming community",
+    "heading": "Take time to step away.",
+    "text": "We are a registered nonprofit organization established to support the spiritual practice of wisdom and promote Theravada meditation. Our Practical Approach helps create sustainable personal transformation."
+  },
+  "showcase": {
+    "ariaLabel": "The center and its grounds",
+    "eyebrow": "A place to practice",
+    "heading": "Rooted in the Pacific Northwest.",
+    "text": "Our center is in Bellingham, Washington. Learn about the center, the teachings, and upcoming retreats.",
+    "link": "Discover the center",
+    "groundsAlt": "A view of the center and its tree-lined grounds",
+    "shrineAlt": "A Buddha statue and flower offerings at the center",
+    "gardenAlt": "Mature trees on the center grounds"
+  },
+  "retreatOptions": {
+    "ariaLabel": "Retreat formats under consideration",
+    "items": [
+      { "icon": "◌", "kicker": "Format under consideration", "title": "Short retreat", "text": "A retreat of around three days is one option being explored. Dates and details are not confirmed.", "link": "Retreat information" },
+      { "icon": "❋", "kicker": "Format under consideration", "title": "Long retreat", "text": "A retreat of around five days is also being considered. Dates and details are not confirmed.", "link": "Retreat information" }
+    ]
+  },
+  "statement": {
+    "eyebrow": "Retreat details in development",
+    "text": "Dates, arrangements, and program information will be shared here."
+  },
+  "faqCallout": {
+    "eyebrow": "Planning a retreat visit?",
+    "heading": "Questions are welcome.",
+    "text": "Read the retreat FAQ or contact the center for general information.",
+    "link": "Read retreat FAQ"
+  }
+}

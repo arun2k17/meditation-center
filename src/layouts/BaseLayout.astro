@@ -1,10 +1,12 @@
 ---
-const { title = 'Northwest Meditation Center', description = 'A registered nonprofit in Bellingham, Washington, supporting wisdom and the study and practice of Theravada meditation.' } = Astro.props;
+import { getContent } from '../data/content';
 import { withBase } from '../utils/paths';
 import '../styles/global.css';
+const { site } = getContent();
+const { title = site.name, description = site.description } = Astro.props;
 ---
 <!doctype html>
-<html lang="en-US">
+<html lang={site.locale}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -12,42 +14,38 @@ import '../styles/global.css';
     <meta name="theme-color" content="#f7f4eb" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
-    <meta property="og:image" content={withBase('/images/center-entrance.jpg')} />
+    <meta property="og:image" content={withBase(site.socialImagePath)} />
     <title>{title}</title>
-    <link rel="icon" type="image/svg+xml" href={withBase('/lotus.svg')} />
+    <link rel="icon" type="image/svg+xml" href={withBase(site.faviconPath)} />
     <script type="application/ld+json" set:html={JSON.stringify({
       '@context': 'https://schema.org',
       '@type': 'NGO',
-      name: 'Northwest Meditation Center',
-      description: 'A registered nonprofit organization supporting the spiritual practice of wisdom and the study and practice of Theravada meditation.',
-      email: 'nwmeditationcenter@gmail.com',
-      telephone: '+1-425-773-1789',
-      address: { '@type': 'PostalAddress', addressLocality: 'Bellingham', addressRegion: 'WA', addressCountry: 'US' },
-      sameAs: ['https://www.facebook.com/NWmeditationcenter'],
+      name: site.name,
+      description: site.tagline,
+      email: site.contact.email,
+      telephone: site.contact.phoneHref,
+      address: { '@type': 'PostalAddress', addressLocality: site.location.city, addressRegion: site.location.regionCode, addressCountry: site.location.countryCode },
+      sameAs: [site.contact.facebook],
     })} />
   </head>
   <body>
-    <a class="skip-link" href="#main">Skip to content</a>
+    <a class="skip-link" href="#main">{site.skipLink}</a>
     <header class="site-header">
       <div class="header-inner">
-        <a class="brand" href={withBase('/')} aria-label="Northwest Meditation Center home">
-          <img src={withBase('/images/northwest-meditation-center-logo.jpg')} alt="" width="62" height="62" />
-          <span><strong>Northwest</strong><small>Meditation Center</small></span>
+        <a class="brand" href={withBase('/')} aria-label={`${site.name} home`}>
+          <img src={withBase(site.logoPath)} alt={site.logoAlt} width="62" height="62" />
+          <span><strong>{site.brandPrimary}</strong><small>{site.brandSecondary}</small></span>
         </a>
-        <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
-        <nav id="site-nav" aria-label="Main navigation">
-          <a href={withBase('/about')}>About</a>
-          <a href={withBase('/retreats')}>Retreats</a>
-          <a href={withBase('/teachings')}>Teachings</a>
-          <a href={withBase('/contact')}>Contact</a>
-          <a href={withBase('/support')}>Support</a>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">{site.menuToggle}</button>
+        <nav id="site-nav" aria-label={site.mainNavigationLabel}>
+          {site.navigation.map((item) => <a href={withBase(item.path)}>{item.label}</a>)}
         </nav>
       </div>
     </header>
     <main id="main"><slot /></main>
     <footer class="site-footer">
       <div class="footer-inner">
-        <small>© 2026 Northwest Meditation Center</small>
+        <small>{site.footerCopyright}</small>
       </div>
     </footer>
     <script>

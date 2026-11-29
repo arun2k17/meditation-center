@@ -1,0 +1,38 @@
+{
+  "title": "Retreats | Northwest Meditation Center",
+  "description": "Retreat program information and planning updates from Northwest Meditation Center.",
+  "eyebrow": "Retreats at Northwest",
+  "headingFirst": "Time away for",
+  "headingSecond": "quiet reflection.",
+  "introduction": "We are planning a retreat program rooted in the Theravada Buddhist tradition. The dates below are sample proposals for review.",
+  "scheduleEyebrow": "A sample two-month view",
+  "scheduleHeading": "Upcoming retreats",
+  "scheduleLabel": "Tentative dates",
+  "scheduleIntroduction": "The draft plan shows one short and one long retreat each month. All dates and event details below are illustrative and have not been confirmed.",
+  "retreatPrefix": "Proposed",
+  "months": [
+    {
+      "name": "December 2026",
+      "retreats": [
+        { "format": "Short retreat", "start": "2026-12-04", "startLabel": "Fri, Dec 4", "end": "2026-12-06", "endLabel": "Sun, Dec 6", "length": "3 days", "note": "Location, arrival details, and registration to be confirmed." },
+        { "format": "Long retreat", "start": "2026-12-18", "startLabel": "Fri, Dec 18", "end": "2026-12-22", "endLabel": "Tue, Dec 22", "length": "5 days", "note": "Location, arrival details, and registration to be confirmed." }
+      ]
+    },
+    {
+      "name": "January 2027",
+      "retreats": [
+        { "format": "Short retreat", "start": "2027-01-08", "startLabel": "Fri, Jan 8", "end": "2027-01-10", "endLabel": "Sun, Jan 10", "length": "3 days", "note": "Location, arrival details, and registration to be confirmed." },
+        { "format": "Long retreat", "start": "2027-01-22", "startLabel": "Fri, Jan 22", "end": "2027-01-26", "endLabel": "Tue, Jan 26", "length": "5 days", "note": "Location, arrival details, and registration to be confirmed." }
+      ]
+    }
+  ],
+  "scheduleNote": "Sample schedule only. Frequency, dates, capacity, accommodations, meals, fees, and program details remain undecided.",
+  "registration": {
+    "eyebrow": "Interested in attending?",
+    "heading": "Join us for a retreat.",
+    "text": "Contact the center for registration details and information about your visit.",
+    "link": "Email about retreats",
+    "subject": "Retreat registration"
+  },
+  "faqLink": "Read retreat FAQ"
+}

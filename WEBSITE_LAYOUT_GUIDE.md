@@ -100,12 +100,21 @@ The FAQ has its own page but is reached from Home and Retreats rather than the m
 
 ## Where to request or make changes
 
-- **Words, dates, profile details, links:** page content is currently written in the corresponding `.astro` page under `src/pages/`.
+- **Words, dates, profile details, links:** edit the relevant JSON file under `src/data/content/locales/en-US/`.
 - **Section order or markup:** update that page’s `.astro` file.
 - **Colors, spacing, typography, grid behavior, and image treatment:** update `src/styles/global.css`.
 - **Logo, navigation, page metadata, and footer:** update `src/layouts/BaseLayout.astro`.
 - **Shared floral ornament:** update `src/components/FloralAccent.astro` or its styles.
 - **Image files:** the current center assets are in `public/images/`; paths are referenced from page markup.
+
+## Content and localization
+
+The default locale is `en-US`. Page templates import a content bundle through `src/data/content/index.ts`; the JSON is bundled during the Astro build and emitted as static HTML. The browser does not request a content API.
+
+- Shared identity, navigation labels, contact details, metadata, and footer text: `src/data/content/locales/en-US/site.json`.
+- Page-specific copy and repeatable records: `src/data/content/locales/en-US/pages/`.
+- To add another language, create matching JSON files under a new locale folder such as `th-TH`, keep the same keys and object shapes, then register the files in `src/data/content/index.ts`. The future language selector and localized URLs can be added separately without coupling translations to the visual layout.
+- Content-only PRs should edit JSON. If a new field or section is needed, update the relevant Astro template as well.
 
 ## Request examples
 

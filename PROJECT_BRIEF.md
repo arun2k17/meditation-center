@@ -55,7 +55,7 @@ Plan a simple, welcoming static website for a Theravada Buddhist center. The cur
 
 - The website is not expected to receive frequent updates.
 - Trusted developers will make updates; there is no requirement for a public editing interface or CMS.
-- Keep content separate from presentation where it makes updates clearer and safer. For a small site, use straightforward Markdown files for longer pages and teachings, and structured data (such as JSON or YAML) for repeatable items like teachers, board members, and events. Avoid adding a CMS or elaborate content pipeline unless maintenance needs change.
+- Keep content separate from presentation so trusted developers can submit content-only PRs with low risk of changing the site. Store user-facing copy and structured records in locale-specific JSON under `src/data/content/locales/`; import them through the locale registry and render them into static pages at build time. Avoid adding a CMS or elaborate content pipeline unless maintenance needs change.
 
 ## Implementation direction (initial recommendation)
 
@@ -63,6 +63,6 @@ Plan a simple, welcoming static website for a Theravada Buddhist center. The cur
 - Hosting direction: GitHub Pages, built and deployed from `main` with GitHub Actions. Keep generated `dist/` output out of source control; set Astro's base path for the repository URL.
 - Keep the design and page layouts stable after the initial design is approved; future updates are expected to be mostly content changes.
 - Navigation and footer decisions: use uniform styling for all main-menu links, including Support; omit footer navigation and separate footer branding/tagline; keep a centered copyright notice naming the center.
-- Store content in files with a consistent format, separate from presentation where practical. Use Markdown for longer pages and teachings, and structured data for repeatable items such as teachers, board members, and events. Add schema validation for repeated content where useful.
+- Current content locale: `en-US`. Keep the same JSON keys when adding `th-TH` so both languages can use the same Astro templates. Public pages remain static; content is not fetched at runtime.
 - Keep client-side JavaScript minimal and limited to features that need it.
 - Keep the calendar simple and manually maintained at first; link to an external calendar only if the center already relies on one.

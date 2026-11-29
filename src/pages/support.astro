@@ -1,11 +1,13 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import FloralAccent from '../components/FloralAccent.astro';
+import { getContent } from '../data/content';
 import { withBase } from '../utils/paths';
-const donationUrl = 'mailto:nwmeditationcenter@gmail.com?subject=Supporting%20Northwest%20Meditation%20Center';
+const { site, pages: { support } } = getContent();
+const supportEmail = `mailto:${site.contact.email}?subject=${encodeURIComponent(support.emailSubject)}`;
 ---
-<BaseLayout title="Support | Northwest Meditation Center">
-  <section class="page-hero"><FloralAccent /><p class="eyebrow">Dana · generosity</p><h1>Support the<br /><em>center.</em></h1><p>Generosity helps sustain the center and support the study and practice of Theravada meditation.</p></section>
-  <section class="donation-section support-page"><div class="donation-inner"><div><p class="eyebrow">Ways to give</p><h2>Offer support</h2><p>For information about supporting Northwest Meditation Center, contact us directly.</p></div><a class="button button-light" href={donationUrl}>Ask about supporting the center <span aria-hidden="true">↗</span></a></div></section>
-  <section class="section-wrap support-note"><p>Questions about supporting the center? <a class="text-link" href={withBase('/contact')}>Contact us →</a></p></section>
+<BaseLayout title={support.title}>
+  <section class="page-hero"><FloralAccent /><p class="eyebrow">{support.eyebrow}</p><h1>{support.headingFirst}<br /><em>{support.headingSecond}</em></h1><p>{support.introduction}</p></section>
+  <section class="donation-section support-page"><div class="donation-inner"><div><p class="eyebrow">{support.givingEyebrow}</p><h2>{support.givingHeading}</h2><p>{support.givingText}</p></div><a class="button button-light" href={supportEmail}>{support.givingLink} <span aria-hidden="true">↗</span></a></div></section>
+  <section class="section-wrap support-note"><p>{support.contactText} <a class="text-link" href={withBase('/contact')}>{support.contactLink} →</a></p></section>
 </BaseLayout>

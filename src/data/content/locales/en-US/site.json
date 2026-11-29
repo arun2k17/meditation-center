@@ -1,0 +1,31 @@
+{
+  "locale": "en-US",
+  "name": "Northwest Meditation Center",
+  "brandPrimary": "Northwest",
+  "brandSecondary": "Meditation Center",
+  "description": "A registered nonprofit in Bellingham, Washington, supporting wisdom and the study and practice of Theravada meditation.",
+  "tagline": "We are a registered non-profit organization, established to support the spiritual practice of wisdom, and promote the study and practice of Theravada meditation. We use the Practical Approach to help with creating a sustainable personal transformation.",
+  "location": { "city": "Bellingham", "region": "Washington", "regionCode": "WA", "countryCode": "US" },
+  "contact": {
+    "email": "nwmeditationcenter@gmail.com",
+    "phone": "(425) 773-1789",
+    "phoneHref": "+14257731789",
+    "facebook": "https://www.facebook.com/NWmeditationcenter",
+    "facebookLabel": "Follow Northwest Meditation Center on Facebook"
+  },
+  "navigation": [
+    { "label": "About", "path": "/about" },
+    { "label": "Retreats", "path": "/retreats" },
+    { "label": "Teachings", "path": "/teachings" },
+    { "label": "Contact", "path": "/contact" },
+    { "label": "Support", "path": "/support" }
+  ],
+  "skipLink": "Skip to content",
+  "menuToggle": "Menu",
+  "mainNavigationLabel": "Main navigation",
+  "footerCopyright": "© 2026 Northwest Meditation Center",
+  "logoAlt": "",
+  "logoPath": "/images/northwest-meditation-center-logo.jpg",
+  "faviconPath": "/lotus.svg",
+  "socialImagePath": "/images/center-entrance.jpg"
+}

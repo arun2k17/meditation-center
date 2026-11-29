@@ -1,0 +1,17 @@
+{
+  "title": "Teachings | Northwest Meditation Center",
+  "description": "Talks and articles from Northwest Meditation Center.",
+  "eyebrow": "Talks & articles",
+  "headingFirst": "Explore the",
+  "headingSecond": "teachings.",
+  "introduction": "Recordings and written reflections will be gathered here as the center shares them.",
+  "listEyebrow": "From the center",
+  "listHeading": "Talks and articles",
+  "listLabel": "Sample entries",
+  "items": [
+    { "kind": "Talk · Video", "title": "An introduction to the Buddha’s path", "description": "A sample talk entry. Add the teacher, date, and approved video link when available.", "className": "teaching-one", "symbol": "▶" },
+    { "kind": "Article", "title": "The practice of generosity", "description": "A sample article entry. Replace this copy with an approved teaching.", "className": "teaching-two", "symbol": "❋" },
+    { "kind": "Talk · Video", "title": "Understanding the Four Noble Truths", "description": "A sample talk entry. Add the teacher, date, and approved video link when available.", "className": "teaching-three", "symbol": "▶" }
+  ],
+  "note": "Sample titles and descriptions only. Add verified articles and links before publishing."
+}
