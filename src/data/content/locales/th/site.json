@@ -1,0 +1,33 @@
+{
+  "locale": "th",
+  "name": "Northwest Meditation Center",
+  "brandPrimary": "Northwest",
+  "brandSecondary": "Meditation Center",
+  "description": "องค์กรไม่แสวงหาผลกำไรที่จดทะเบียนในเมืองเฟอร์นเดล รัฐวอชิงตัน สนับสนุนการพัฒนาปัญญา ตลอดจนการศึกษาและการปฏิบัติสมาธิตามแนวทางเถรวาท",
+  "tagline": "Northwest Meditation Center เป็นองค์กรไม่แสวงหาผลกำไรที่จดทะเบียนในเมืองเฟอร์นเดล รัฐวอชิงตัน ยินดีต้อนรับผู้คนทุกเชื้อชาติ ภาษา และภูมิหลังทางสังคมที่มุ่งมั่นพัฒนาจิตใจ เพื่อดำเนินชีวิตด้วยสติท่ามกลางกระแสความเปลี่ยนแปลงอันวุ่นวายของโลก และมุ่งสู่ความหลุดพ้นจากทุกข์ตามแนวทางพุทธธรรม คือ มรรค ผล และนิพพาน",
+  "location": { "city": "เฟอร์นเดล", "region": "วอชิงตัน", "regionCode": "WA", "countryCode": "US" },
+  "contact": {
+    "email": "nwmeditationcenter@gmail.com",
+    "phone": "(425) 773-1789",
+    "phoneHref": "+14257731789",
+    "facebook": "https://www.facebook.com/NWmeditationcenter",
+    "facebookLabel": "ติดตาม Northwest Meditation Center บน Facebook"
+  },
+  "navigation": [
+    { "label": "เกี่ยวกับศูนย์", "path": "/about" },
+    { "label": "ปฏิบัติธรรม", "path": "/retreats" },
+    { "label": "คำสอน", "path": "/teachings" },
+    { "label": "ติดต่อ", "path": "/contact" },
+    { "label": "สนับสนุน", "path": "/support" }
+  ],
+  "skipLink": "ข้ามไปยังเนื้อหาหลัก",
+  "menuToggle": "เมนู",
+  "mainNavigationLabel": "เมนูหลัก",
+  "switchToEnglish": "เปลี่ยนภาษาเป็น English",
+  "switchToThai": "เปลี่ยนภาษาเป็นไทย",
+  "footerCopyright": "© 2026 Northwest Meditation Center",
+  "logoAlt": "",
+  "logoPath": "/images/northwest-meditation-center-logo.jpg",
+  "faviconPath": "/lotus.svg",
+  "socialImagePath": "/images/center-entrance.jpg"
+}

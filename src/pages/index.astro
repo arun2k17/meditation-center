@@ -1,16 +1,17 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { getContent } from '../data/content';
-import { withBase } from '../utils/paths';
-const { pages: { home } } = getContent();
+import { withBase, withLocale } from '../utils/paths';
+const locale = Astro.props.locale ?? 'en-US';
+const { pages: { home } } = getContent(locale);
 ---
-<BaseLayout title={home.title} description={home.description}>
+<BaseLayout locale={locale} title={home.title} description={home.description}>
   <section class="hero">
     <div class="hero-copy">
       <p class="eyebrow">{home.hero.eyebrow}</p>
       <h1>{home.hero.headingFirst}<br /><em>{home.hero.headingSecond}</em></h1>
       <p class="hero-intro">{home.hero.introduction}</p>
-      <div class="hero-actions"><a class="button button-dark hero-primary" href={withBase('/retreats')}>{home.hero.retreatLink} <span aria-hidden="true">→</span></a><a class="text-link" href={withBase('/about')}>{home.hero.aboutLink}</a></div>
+      <div class="hero-actions"><a class="button button-dark hero-primary" href={withLocale('/retreats', locale)}>{home.hero.retreatLink} <span aria-hidden="true">→</span></a><a class="text-link" href={withLocale('/about', locale)}>{home.hero.aboutLink}</a></div>
     </div>
     <div class="hero-art">
       <img class="hero-photo" src={withBase('/images/center-entrance.jpg')} alt={home.hero.entranceAlt} fetchpriority="high" />

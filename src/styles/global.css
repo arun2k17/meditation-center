@@ -45,6 +45,14 @@ body{background-image:radial-gradient(ellipse at 100% 16%,rgba(183,144,87,.09),t
 @media(max-width:800px){.place-showcase{grid-template-columns:1fr 1fr;grid-template-rows:230px 160px;grid-template-areas:"main main" "shrine woods";padding-top:4px;padding-bottom:48px;gap:11px}.brand img{width:52px;height:52px}.contact-photo{height:190px}}
 .hero-floral{position:absolute;z-index:1;right:4%;bottom:-35px;width:clamp(145px,21vw,235px);height:auto;opacity:.27;mix-blend-mode:multiply;transform:rotate(-7deg);pointer-events:none}
 .hero-primary{padding:16px 24px;font-size:14px;gap:24px;box-shadow:0 5px 14px rgba(39,53,45,.16)}
+.header-actions{display:flex;align-items:center;gap:14px;margin-left:20px}
+.language-switch{display:inline-flex;align-items:center;justify-content:center;min-width:42px;padding:6px 10px;border:1px solid var(--line);border-radius:999px;color:var(--green);font-size:11px;font-weight:600;line-height:1.3;text-decoration:none;white-space:nowrap}
+.language-switch:hover{background:var(--paper-deep)}
+html[lang="th"]{--sans:"Noto Sans Thai","Leelawadee UI",Tahoma,system-ui,sans-serif;--serif:"Noto Sans Thai","Leelawadee UI",Tahoma,system-ui,sans-serif}
+html[lang="th"] .eyebrow{letter-spacing:normal;font-size:12px}
+html[lang="th"] .site-header nav a{letter-spacing:normal;font-size:12px}
+html[lang="th"] .hero h1,html[lang="th"] .page-hero h1{line-height:1.35;letter-spacing:0}
+@media(max-width:800px){.header-actions{gap:9px;margin-left:auto}.language-switch{padding:7px 10px}}
 .temple{z-index:2}
 .art-caption{z-index:3}
 .page-hero{position:relative;isolation:isolate;overflow:hidden;background-image:radial-gradient(circle at 17% 25%,rgba(192,151,83,.13),transparent 32%),linear-gradient(135deg,#f2eddf 0%,#ece6d9 58%,#e6e0d2 100%)}

@@ -2,12 +2,13 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import FloralAccent from '../components/FloralAccent.astro';
 import { getContent } from '../data/content';
-import { withBase } from '../utils/paths';
-const { site, pages: { support } } = getContent();
+import { withBase, withLocale } from '../utils/paths';
+const locale = Astro.props.locale ?? 'en-US';
+const { site, pages: { support } } = getContent(locale);
 const supportEmail = `mailto:${site.contact.email}?subject=${encodeURIComponent(support.emailSubject)}`;
 ---
-<BaseLayout title={support.title}>
+<BaseLayout locale={locale} title={support.title}>
   <section class="page-hero"><FloralAccent /><p class="eyebrow">{support.eyebrow}</p><h1>{support.headingFirst}<br /><em>{support.headingSecond}</em></h1><p>{support.introduction}</p></section>
   <section class="donation-section support-page"><div class="donation-inner"><div><p class="eyebrow">{support.givingEyebrow}</p><h2>{support.givingHeading}</h2><p>{support.givingText}</p></div><a class="button button-light" href={supportEmail}>{support.givingLink} <span aria-hidden="true">↗</span></a></div></section>
-  <section class="section-wrap support-note"><p>{support.contactText} <a class="text-link" href={withBase('/contact')}>{support.contactLink} →</a></p></section>
+  <section class="section-wrap support-note"><p>{support.contactText} <a class="text-link" href={withLocale('/contact', locale)}>{support.contactLink} →</a></p></section>
 </BaseLayout>

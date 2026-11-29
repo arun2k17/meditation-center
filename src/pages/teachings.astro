@@ -2,9 +2,10 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import FloralAccent from '../components/FloralAccent.astro';
 import { getContent } from '../data/content';
-const { pages: { teachings } } = getContent();
+const locale = Astro.props.locale ?? 'en-US';
+const { pages: { teachings } } = getContent(locale);
 ---
-<BaseLayout title={teachings.title} description={teachings.description}>
+<BaseLayout locale={locale} title={teachings.title} description={teachings.description}>
   <section class="page-hero"><FloralAccent /><p class="eyebrow">{teachings.eyebrow}</p><h1>{teachings.headingFirst}<br /><em>{teachings.headingSecond}</em></h1><p>{teachings.introduction}</p></section>
   <section class="section-wrap teachings-section"><div class="section-title-row"><div><p class="eyebrow">{teachings.listEyebrow}</p><h2>{teachings.listHeading}</h2></div></div><div class="teachings-grid">{teachings.items.map((item) => <article class="teaching-card"><div class={`teaching-art ${item.className}`} aria-hidden="true"><span>{item.symbol}</span></div><div class="teaching-body"><p class="eyebrow">{item.kind}</p><h3>{item.title}</h3><p>{item.description}</p></div></article>)}</div></section>
 </BaseLayout>

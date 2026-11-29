@@ -1,9 +1,21 @@
 ---
 import { getContent } from '../data/content';
-import { withBase } from '../utils/paths';
+import { withBase, withLocale } from '../utils/paths';
 import '../styles/global.css';
-const { site } = getContent();
+const locale = Astro.props.locale ?? 'en-US';
+const { site } = getContent(locale);
 const { title = site.name, description = site.description } = Astro.props;
+const basePrefix = import.meta.env.BASE_URL.replace(/\/$/, '');
+let currentPath = Astro.url.pathname.startsWith(`${basePrefix}/`)
+  ? Astro.url.pathname.slice(basePrefix.length)
+  : Astro.url.pathname;
+currentPath = currentPath.replace(/\/+$/, '') || '/';
+if (currentPath === basePrefix) currentPath = '/';
+if (locale === 'th') currentPath = currentPath.replace(/^\/th(?=\/|$)/, '') || '/';
+const alternatePath = locale === 'th'
+  ? currentPath
+  : currentPath === '/' ? '/th' : `/th${currentPath}`;
+const languageSwitchHref = withBase(alternatePath.endsWith('/') ? alternatePath : `${alternatePath}/`);
 ---
 <!doctype html>
 <html lang={site.locale}>
@@ -32,14 +44,17 @@ const { title = site.name, description = site.description } = Astro.props;
     <a class="skip-link" href="#main">{site.skipLink}</a>
     <header class="site-header">
       <div class="header-inner">
-        <a class="brand" href={withBase('/')} aria-label={`${site.name} home`}>
+        <a class="brand" href={withLocale('/', locale)} aria-label={`${site.name} home`}>
           <img src={withBase(site.logoPath)} alt={site.logoAlt} width="62" height="62" />
           <span><strong>{site.brandPrimary}</strong><small>{site.brandSecondary}</small></span>
         </a>
-        <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">{site.menuToggle}</button>
         <nav id="site-nav" aria-label={site.mainNavigationLabel}>
-          {site.navigation.map((item) => <a href={withBase(item.path)}>{item.label}</a>)}
+          {site.navigation.map((item) => <a href={withLocale(item.path, locale)}>{item.label}</a>)}
         </nav>
+        <div class="header-actions">
+          <a class="language-switch" href={languageSwitchHref} lang={locale === 'th' ? 'en' : 'th'} hreflang={locale === 'th' ? 'en-US' : 'th'} aria-label={locale === 'th' ? site.switchToEnglish : site.switchToThai}>{locale === 'th' ? 'English' : 'ไทย'}</a>
+          <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">{site.menuToggle}</button>
+        </div>
       </div>
     </header>
     <main id="main"><slot /></main>

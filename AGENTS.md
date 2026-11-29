@@ -4,6 +4,8 @@
 
 - This is a static website built with Astro. Keep it lightweight; do not add React or a runtime content system for this site.
 - Keep page content separate from implementation in `src/data/content/locales/`. Templates and shared layout live under `src/pages/`, `src/layouts/`, and `src/components/`.
+- English (US) is served from the root routes; Thai is served from matching `/th/` routes. Keep both locale bundles complete and language links mapped to the same page when possible.
+- Thai translations are a best-effort draft until reviewed by a fluent human. Keep the locale files easy to revise and do not present machine-translated wording as human-approved.
 - The layout is intended to stay stable while trusted developers make occasional content updates. Keep content easy to edit and avoid coupling it to visual implementation details.
 - The site has no user login and does not collect user data.
 
