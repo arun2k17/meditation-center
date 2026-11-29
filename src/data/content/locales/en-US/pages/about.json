@@ -11,5 +11,14 @@
   ],
   "teacherEyebrow": "Teacher guidance",
   "teacherHeading": "Experienced Vipassana guidance.",
-  "teacherParagraph": "The Center provides guidance under the supervision of a resident Vipassana teacher with many years of experience in meditation practice and in teaching both Samatha (concentration meditation) and Vipassana (insight meditation)."
+  "teacherParagraph": "The Center provides guidance under the supervision of a resident Vipassana teacher with many years of experience in meditation practice and in teaching both Samatha (concentration meditation) and Vipassana (insight meditation).",
+  "teacherRole": "Resident Vipassana teacher",
+  "teacherSymbol": "☼",
+  "boardEyebrow": "Board members",
+  "boardHeading": "The people who care for the center.",
+  "boardMembers": [
+    { "role": "Board member", "symbol": "❋" },
+    { "role": "Board member", "symbol": "◌" },
+    { "role": "Board member", "symbol": "✿" }
+  ]
 }

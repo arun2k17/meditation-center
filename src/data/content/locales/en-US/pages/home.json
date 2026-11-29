@@ -17,11 +17,7 @@
     "text": "Northwest Meditation Center is a registered non-profit organization in Ferndale, Washington that welcomes people of all nationalities, languages, and social backgrounds who are committed to spiritual development, enabling them to live with mindful awareness amid the turbulent currents of the modern world and ultimately attain liberation from suffering through the Buddhist path of Magga (Path), Phala (Fruition), and Nibbana (Liberation)."
   },
   "showcase": {
-    "ariaLabel": "The center and its grounds",
-    "eyebrow": "A place to practice",
-    "heading": "Rooted in the Pacific Northwest.",
-    "text": "Our center is in Ferndale, Washington. Learn about the center, the teachings, and upcoming retreats.",
-    "link": "Discover the center",
+    "ariaLabel": "Photographs of the center and its grounds",
     "groundsAlt": "A view of the center and its tree-lined grounds",
     "shrineAlt": "A Buddha statue and flower offerings at the center",
     "gardenAlt": "Mature trees on the center grounds"
@@ -35,7 +31,7 @@
   },
   "statement": {
     "eyebrow": "Our location",
-    "text": "Northwest Meditation Center is located in Ferndale, Washington."
+    "text": "Ferndale, Washington"
   },
   "faqCallout": {
     "eyebrow": "Planning a retreat visit?",

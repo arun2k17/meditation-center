@@ -7,5 +7,17 @@ const { pages: { about } } = getContent();
 <BaseLayout title={about.title}>
   <section class="page-hero"><FloralAccent /><p class="eyebrow">{about.eyebrow}</p><h1>{about.headingFirst}<br /><em>{about.headingSecond}</em></h1><p>{about.introduction}</p></section>
   <section class="content-grid section-wrap"><div><p class="eyebrow">{about.purposeEyebrow}</p><h2>{about.purposeHeading}</h2></div><div class="prose">{about.purposeParagraphs.map((paragraph) => <p>{paragraph}</p>)}</div></section>
-  <section class="people-section"><div class="section-wrap"><p class="eyebrow">{about.teacherEyebrow}</p><h2>{about.teacherHeading}</h2><p class="prose">{about.teacherParagraph}</p></div></section>
+  <section class="people-section"><div class="section-wrap">
+    <p class="eyebrow">{about.teacherEyebrow}</p><h2>{about.teacherHeading}</h2>
+    <div class="people-grid teacher-grid"><article class="person-card">
+      <div class="portrait portrait-one">{about.teacherSymbol}</div>
+      <p class="eyebrow">{about.teacherRole}</p><p>{about.teacherParagraph}</p>
+    </article></div>
+    <div class="board-section"><p class="eyebrow">{about.boardEyebrow}</p><h2>{about.boardHeading}</h2>
+      <div class="people-grid">{about.boardMembers.map((person, index) => <article class="person-card">
+        <div class={`portrait portrait-${['one','two','three'][index % 3]}`}>{person.symbol}</div>
+        <p class="eyebrow">{person.role}</p>
+      </article>)}</div>
+    </div>
+  </div></section>
 </BaseLayout>
