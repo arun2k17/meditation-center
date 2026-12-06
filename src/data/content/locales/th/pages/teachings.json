@@ -4,12 +4,11 @@
   "eyebrow": "ธรรมบรรยายและบทความ",
   "headingFirst": "สำรวจ",
   "headingSecond": "คำสอน",
-  "introduction": "รวบรวมบันทึกเสียงและข้อเขียนธรรมะที่ศูนย์เผยแพร่",
+  "introduction": "Articles by Ajahn George.",
   "listEyebrow": "จากศูนย์ของเรา",
   "listHeading": "ธรรมบรรยายและบทความ",
   "items": [
-    { "kind": "ธรรมบรรยาย · วิดีโอ", "title": "แนะนำเส้นทางแห่งพุทธธรรม", "description": "ตัวอย่างรายการธรรมบรรยาย เพิ่มชื่อครูผู้สอน วันที่ และลิงก์วิดีโอที่ได้รับอนุมัติเมื่อพร้อมเผยแพร่", "className": "teaching-one", "symbol": "▶" },
-    { "kind": "บทความ", "title": "การปฏิบัติแห่งการให้", "description": "ตัวอย่างรายการบทความ โปรดแทนที่ด้วยเนื้อหาธรรมะที่ได้รับอนุมัติ", "className": "teaching-two", "symbol": "❋" },
-    { "kind": "ธรรมบรรยาย · วิดีโอ", "title": "ทำความเข้าใจอริยสัจสี่", "description": "ตัวอย่างรายการธรรมบรรยาย เพิ่มชื่อครูผู้สอน วันที่ และลิงก์วิดีโอที่ได้รับอนุมัติเมื่อพร้อมเผยแพร่", "className": "teaching-three", "symbol": "▶" }
+    { "kind": "Article · Ajahn George", "title": "Intention is Kamma", "description": "An exploration of the Buddha’s teaching that intention is kamma and how mental actions shape the mind.", "url": "https://www.atamma.org/2026/09/08/intention-is-kamma/", "linkLabel": "Read article", "className": "teaching-one", "symbol": "❋" },
+    { "kind": "Article · Ajahn George", "title": "Why Does Anger Still Burn Long After the Event Is Over?", "description": "A reflection on how anger is sustained by repeated attention, and how mindfulness can help us understand and release it.", "url": "https://www.atamma.org/2026/08/28/why-does-anger-still-burn-long-after-the-event-is-over/", "linkLabel": "Read article", "className": "teaching-two", "symbol": "✿" }
   ]
 }

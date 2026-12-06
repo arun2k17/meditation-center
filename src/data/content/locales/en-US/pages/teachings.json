@@ -4,12 +4,11 @@
   "eyebrow": "Talks & articles",
   "headingFirst": "Explore the",
   "headingSecond": "teachings.",
-  "introduction": "Recordings and written reflections will be gathered here as the center shares them.",
+  "introduction": "Articles by Ajahn George.",
   "listEyebrow": "From the center",
   "listHeading": "Talks and articles",
   "items": [
-    { "kind": "Talk · Video", "title": "An introduction to the Buddha’s path", "description": "A sample talk entry. Add the teacher, date, and approved video link when available.", "className": "teaching-one", "symbol": "▶" },
-    { "kind": "Article", "title": "The practice of generosity", "description": "A sample article entry. Replace this copy with an approved teaching.", "className": "teaching-two", "symbol": "❋" },
-    { "kind": "Talk · Video", "title": "Understanding the Four Noble Truths", "description": "A sample talk entry. Add the teacher, date, and approved video link when available.", "className": "teaching-three", "symbol": "▶" }
+    { "kind": "Article · Ajahn George", "title": "Intention is Kamma", "description": "An exploration of the Buddha’s teaching that intention is kamma and how mental actions shape the mind.", "url": "https://www.atamma.org/2026/09/08/intention-is-kamma/", "linkLabel": "Read article", "className": "teaching-one", "symbol": "❋" },
+    { "kind": "Article · Ajahn George", "title": "Why Does Anger Still Burn Long After the Event Is Over?", "description": "A reflection on how anger is sustained by repeated attention, and how mindfulness can help us understand and release it.", "url": "https://www.atamma.org/2026/08/28/why-does-anger-still-burn-long-after-the-event-is-over/", "linkLabel": "Read article", "className": "teaching-two", "symbol": "✿" }
   ]
 }
