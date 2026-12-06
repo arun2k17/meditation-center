@@ -14,11 +14,14 @@
   "teachers": [
     {
       "name": "Ajahn Ritthi Thirajitto",
-      "bio": "Atammayatarama ระบุว่า Ajahn Ritthi เป็นเจ้าอาวาสของวัด และกล่าวถึงการทำงานของท่านในสภาคณะสงฆ์ไทยในสหรัฐฯ ท่านบรรพชาเป็นสามเณรเมื่ออายุ 14 ปี และอุทิศตนศึกษาสืบทอดและเผยแผ่พระพุทธศาสนามานานกว่าสี่ทศวรรษ ปัจจุบันท่านดูแลชุมชนพุทธศาสนิกชนหลากหลายเชื้อชาติในเขต Greater Seattle รัฐบริติชโคลัมเบีย และประเทศไทย",
+      "bio": "Ajahn Ritthi ดำรงตำแหน่งประธานของ Northwest Meditation Center และเป็นเจ้าอาวาสของ Atammayatarama Buddhist Monastery ที่เมือง Woodinville รัฐวอชิงตัน ซึ่งท่านดำรงตำแหน่งนี้มา 16 ปี และเป็นกรรมการของสภาคณะสงฆ์ไทยในสหรัฐอเมริกา โดยได้รับเลือกให้ดำรงตำแหน่งมา 17 ปี\n\nตามประเพณีไทย Ajahn Ritthi ได้บรรพชาเป็นสามเณรเมื่ออายุ 14 ปี แม้บิดามารดาคาดว่าท่านจะลาสิกขาหลังจากบวชได้หนึ่งเดือน ท่านกลับเลือกดำรงชีวิตในเพศบรรพชิตต่อไป ตลอดเวลากว่า 42 ปีที่ผ่านมา ท่านอุทิศตนศึกษาสืบทอดและเผยแผ่คำสอนของพระพุทธเจ้าตามพระไตรปิฎกบาลี อันเป็นหลักของพระพุทธศาสนาเถรวาท ปัจจุบันท่านเป็นผู้นำทางจิตวิญญาณของชุมชนชาวพุทธขนาดใหญ่ที่ประกอบด้วยผู้คนหลากหลายเชื้อชาติในเขต Greater Seattle รัฐบริติชโคลัมเบีย และประเทศไทย",
       "image": "/images/ajahn-ritthi.webp",
       "imageAlt": "Ajahn Ritthi Thirajitto",
       "sourceLabel": "แหล่งที่มาของประวัติและภาพ: Atammayatarama Buddhist Monastery",
-      "sourceUrl": "https://www.atamma.org/people/ajahn-ritthi/"
+      "sourceUrl": "https://www.atamma.org/people/ajahn-ritthi/",
+      "interviewIntro": "บทสัมภาษณ์ Ajahn Ritthi โดย Ven. Santidhammo:",
+      "interviewTitle": "The Woods are full of them",
+      "interviewUrl": "http://www.atamma1.dreamhosters.com/2014/10/20/the-woods-are-full-of-them/"
     },
     {
       "name": "Phra Ajahn Palad Jackris",

@@ -13,7 +13,7 @@ const { pages: { about } } = getContent(locale);
     <p class="eyebrow">{about.teacherEyebrow}</p><h2>{about.teacherHeading}</h2>
     <div class="teacher-list">{about.teachers.map((teacher) => <article class="teacher-profile">
       {teacher.image && <img class="teacher-photo" src={withBase(teacher.image)} alt={teacher.imageAlt} loading="lazy" />}
-      <div class="teacher-copy"><h3>{teacher.name}</h3><p>{teacher.bio}</p><a class="teacher-source" href={teacher.sourceUrl} target="_blank" rel="noopener noreferrer">{teacher.sourceLabel} ↗</a></div>
+      <div class="teacher-copy"><h3>{teacher.name}</h3>{teacher.bio.split('\n\n').map((paragraph) => <p>{paragraph}</p>)}{teacher.interviewUrl && <p>{teacher.interviewIntro} <a href={teacher.interviewUrl} target="_blank" rel="noopener noreferrer">{teacher.interviewTitle}</a></p>}<a class="teacher-source" href={teacher.sourceUrl} target="_blank" rel="noopener noreferrer">{teacher.sourceLabel} ↗</a></div>
     </article>)}</div>
     <div class="board-section"><h2>{about.boardHeading}</h2>
       <ul class="board-list">{about.boardMembers.map((member) => <li><span>{member.name}</span><span>{member.title}</span></li>)}</ul>

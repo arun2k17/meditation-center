@@ -14,11 +14,14 @@
   "teachers": [
     {
       "name": "Ajahn Ritthi Thirajitto",
-      "bio": "Atammayatarama identifies Ajahn Ritthi as its abbot and notes his service on the Council of Thai Bhikkhus in the U.S. He entered novice ordination at age 14 and has devoted more than four decades to the Buddha’s teachings. He guides a diverse community across the greater Seattle area, British Columbia, and Thailand.",
+      "bio": "Ajahn Ritthi is the President of the Northwest Meditation Center and Abbot of Atammayatarama Buddhist Monastery in Woodinville, WA, a position he has held for 16 years and a board member of The Council of Thai Bhikkhus in the U.S.A., an elected position he has filled for 17 years.\n\nFollowing the Thai tradition, Ajahn Ritthi, received novice ‘samanera’ ordination as a 14 year old boy. To the surprise of his parents, he chose to carry forward in the holy life rather than to disrobe after a month as was their expectation. For over 42 years now, Ajahn has tirelessly dedicated himself to the cultivation and dissemination of the Buddha’s teachings according to the Pali Canon upon which Theravada Buddhism relies. Today he serves as the spiritual head of a substantial Buddhist community comprised of many nationalities in the greater Seattle area, in British Columbia and in Thailand.",
       "image": "/images/ajahn-ritthi.webp",
       "imageAlt": "Ajahn Ritthi Thirajitto",
       "sourceLabel": "Biography and portrait source: Atammayatarama Buddhist Monastery",
-      "sourceUrl": "https://www.atamma.org/people/ajahn-ritthi/"
+      "sourceUrl": "https://www.atamma.org/people/ajahn-ritthi/",
+      "interviewIntro": "Interview of Ajahn Ritthi by Ven. Santidhammo:",
+      "interviewTitle": "The Woods are full of them",
+      "interviewUrl": "http://www.atamma1.dreamhosters.com/2014/10/20/the-woods-are-full-of-them/"
     },
     {
       "name": "Phra Ajahn Palad Jackris",
