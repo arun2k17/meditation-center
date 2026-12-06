@@ -9,16 +9,32 @@
   "purposeParagraphs": [
     "Northwest Meditation Center is a registered non-profit organization in Ferndale, Washington that welcomes people of all nationalities, languages, and social backgrounds who are committed to spiritual development, enabling them to live with mindful awareness amid the turbulent currents of the modern world and ultimately attain liberation from suffering through the Buddhist path of Magga (Path), Phala (Fruition), and Nibbana (Liberation)."
   ],
-  "teacherEyebrow": "Teacher guidance",
-  "teacherHeading": "Experienced Vipassana guidance.",
-  "teacherParagraph": "The Center provides guidance under the supervision of a resident Vipassana teacher with many years of experience in meditation practice and in teaching both Samatha (concentration meditation) and Vipassana (insight meditation).",
-  "teacherRole": "Resident Vipassana teacher",
-  "teacherSymbol": "☼",
-  "boardEyebrow": "Board members",
-  "boardHeading": "The people who care for the center.",
+  "teacherEyebrow": "Our teachers",
+  "teacherHeading": "Guidance in the Theravada tradition.",
+  "teachers": [
+    {
+      "name": "Ajahn Ritthi Thirajitto",
+      "bio": "Atammayatarama identifies Ajahn Ritthi as its abbot and notes his service on the Council of Thai Bhikkhus in the U.S. He entered novice ordination at age 14 and has devoted more than four decades to the Buddha’s teachings. He guides a diverse community across the greater Seattle area, British Columbia, and Thailand.",
+      "image": "/images/ajahn-ritthi.webp",
+      "imageAlt": "Ajahn Ritthi Thirajitto",
+      "sourceLabel": "Biography and portrait source: Atammayatarama Buddhist Monastery",
+      "sourceUrl": "https://www.atamma.org/people/ajahn-ritthi/"
+    },
+    {
+      "name": "Phra Ajahn Palad Jackris",
+      "bio": "Atammayatarama’s profile identifies Phra Ajahn Palad Jackris as also known as Ajahn George. It says he was born in Ayutthaya, studied pharmacy at Gujarat University, trained as a meditation master at Rishikesh Hermitage in 1987, and later earned a master’s degree in social development at Colorado University. The profile also describes him as an Advanced Dhamma scholar and says he has taught Vipassana for 27 years in the U.S. and Thailand.",
+      "imageAlt": "",
+      "sourceLabel": "Biography source: Atammayatarama Buddhist Monastery",
+      "sourceUrl": "https://www.atamma.org/people/phra-ajahn-palad-jackris/"
+    }
+  ],
+  "boardHeading": "Board members",
   "boardMembers": [
-    { "role": "Board member", "symbol": "❋" },
-    { "role": "Board member", "symbol": "◌" },
-    { "role": "Board member", "symbol": "✿" }
+    { "name": "Venerable Ritthi Thirajitto", "title": "President" },
+    { "name": "Venerable Jackris Thanawaro", "title": "Vice President (1)" },
+    { "name": "Anuchit Tipasatien", "title": "Vice President (2)" },
+    { "name": "Teeetiporn Chamchun", "title": "Secretary" },
+    { "name": "Sirilak Campbell", "title": "Treasurer" },
+    { "name": "Suttida Hill", "title": "Assistant Secretary" }
   ]
 }

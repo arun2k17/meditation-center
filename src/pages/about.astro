@@ -2,6 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import FloralAccent from '../components/FloralAccent.astro';
 import { getContent } from '../data/content';
+import { withBase } from '../utils/paths';
 const locale = Astro.props.locale ?? 'en-US';
 const { pages: { about } } = getContent(locale);
 ---
@@ -10,15 +11,12 @@ const { pages: { about } } = getContent(locale);
   <section class="content-grid section-wrap"><div><p class="eyebrow">{about.purposeEyebrow}</p><h2>{about.purposeHeading}</h2></div><div class="prose">{about.purposeParagraphs.map((paragraph) => <p>{paragraph}</p>)}</div></section>
   <section class="people-section"><div class="section-wrap">
     <p class="eyebrow">{about.teacherEyebrow}</p><h2>{about.teacherHeading}</h2>
-    <div class="people-grid teacher-grid"><article class="person-card">
-      <div class="portrait portrait-one">{about.teacherSymbol}</div>
-      <p class="eyebrow">{about.teacherRole}</p><p>{about.teacherParagraph}</p>
-    </article></div>
-    <div class="board-section"><p class="eyebrow">{about.boardEyebrow}</p><h2>{about.boardHeading}</h2>
-      <div class="people-grid">{about.boardMembers.map((person, index) => <article class="person-card">
-        <div class={`portrait portrait-${['one','two','three'][index % 3]}`}>{person.symbol}</div>
-        <p class="eyebrow">{person.role}</p>
-      </article>)}</div>
+    <div class="teacher-list">{about.teachers.map((teacher) => <article class="teacher-profile">
+      {teacher.image && <img class="teacher-photo" src={withBase(teacher.image)} alt={teacher.imageAlt} loading="lazy" />}
+      <div class="teacher-copy"><h3>{teacher.name}</h3><p>{teacher.bio}</p><a class="teacher-source" href={teacher.sourceUrl} target="_blank" rel="noopener noreferrer">{teacher.sourceLabel} ↗</a></div>
+    </article>)}</div>
+    <div class="board-section"><h2>{about.boardHeading}</h2>
+      <ul class="board-list">{about.boardMembers.map((member) => <li><span>{member.name}</span><span>{member.title}</span></li>)}</ul>
     </div>
   </div></section>
 </BaseLayout>

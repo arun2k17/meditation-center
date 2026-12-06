@@ -5,7 +5,7 @@
   "brandSecondary": "Meditation Center",
   "description": "องค์กรไม่แสวงหาผลกำไรที่จดทะเบียนในเมืองเฟอร์นเดล รัฐวอชิงตัน สนับสนุนการพัฒนาปัญญา ตลอดจนการศึกษาและการปฏิบัติสมาธิตามแนวทางเถรวาท",
   "tagline": "Northwest Meditation Center เป็นองค์กรไม่แสวงหาผลกำไรที่จดทะเบียนในเมืองเฟอร์นเดล รัฐวอชิงตัน ยินดีต้อนรับผู้คนทุกเชื้อชาติ ภาษา และภูมิหลังทางสังคมที่มุ่งมั่นพัฒนาจิตใจ เพื่อดำเนินชีวิตด้วยสติท่ามกลางกระแสความเปลี่ยนแปลงอันวุ่นวายของโลก และมุ่งสู่ความหลุดพ้นจากทุกข์ตามแนวทางพุทธธรรม คือ มรรค ผล และนิพพาน",
-  "location": { "city": "เฟอร์นเดล", "region": "วอชิงตัน", "regionCode": "WA", "countryCode": "US" },
+  "location": { "streetAddress": "1788 Matz Road", "city": "Ferndale", "region": "Washington", "regionCode": "WA", "postalCode": "98248", "countryCode": "US" },
   "contact": {
     "email": "nwmeditationcenter@gmail.com",
     "phone": "(425) 773-1789",

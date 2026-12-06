@@ -53,6 +53,17 @@ html[lang="th"] .eyebrow{letter-spacing:normal;font-size:12px}
 html[lang="th"] .site-header nav a{letter-spacing:normal;font-size:12px}
 html[lang="th"] .hero h1,html[lang="th"] .page-hero h1{line-height:1.35;letter-spacing:0}
 @media(max-width:800px){.header-actions{gap:9px;margin-left:auto}.language-switch{padding:7px 10px}}
+.teacher-list{display:grid;gap:20px}
+.teacher-profile{display:grid;grid-template-columns:210px minmax(0,1fr);align-items:start;gap:24px;background:#f9f7f0;padding:20px}
+.teacher-photo{display:block;width:100%;height:250px;object-fit:cover;object-position:center 30%;background:#e6e0d2}
+.teacher-copy h3{font:500 24px/1.3 var(--serif);margin:0 0 12px}
+.teacher-copy p{font-size:13px;line-height:1.85;color:#606b60;margin:0 0 14px}
+.teacher-source{font-size:11px;color:var(--green);text-underline-offset:3px}
+.board-section{margin-top:54px}
+.board-section h2{font-size:30px;margin-bottom:18px}
+.board-list{max-width:850px;list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.board-list li{display:flex;justify-content:space-between;gap:24px;padding:13px 2px;border-bottom:1px solid var(--line);font-size:14px}
+@media(max-width:800px){.teacher-profile{grid-template-columns:1fr;gap:17px;padding:16px}.teacher-photo{width:min(100%,260px);height:280px}.board-list li{align-items:flex-start;flex-direction:column;gap:2px}}
 .temple{z-index:2}
 .art-caption{z-index:3}
 .page-hero{position:relative;isolation:isolate;overflow:hidden;background-image:radial-gradient(circle at 17% 25%,rgba(192,151,83,.13),transparent 32%),linear-gradient(135deg,#f2eddf 0%,#ece6d9 58%,#e6e0d2 100%)}

@@ -36,7 +36,7 @@ const languageSwitchHref = withBase(alternatePath.endsWith('/') ? alternatePath 
       description: site.tagline,
       email: site.contact.email,
       telephone: site.contact.phoneHref,
-      address: { '@type': 'PostalAddress', addressLocality: site.location.city, addressRegion: site.location.regionCode, addressCountry: site.location.countryCode },
+      address: { '@type': 'PostalAddress', streetAddress: site.location.streetAddress, addressLocality: site.location.city, addressRegion: site.location.regionCode, postalCode: site.location.postalCode, addressCountry: site.location.countryCode },
       sameAs: [site.contact.facebook],
     })} />
   </head>

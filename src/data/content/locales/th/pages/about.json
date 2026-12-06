@@ -9,16 +9,32 @@
   "purposeParagraphs": [
     "Northwest Meditation Center เป็นองค์กรไม่แสวงหาผลกำไรที่จดทะเบียนในเมืองเฟอร์นเดล รัฐวอชิงตัน ยินดีต้อนรับผู้คนทุกเชื้อชาติ ภาษา และภูมิหลังทางสังคมที่มุ่งมั่นพัฒนาจิตใจ เพื่อดำเนินชีวิตด้วยสติท่ามกลางกระแสความเปลี่ยนแปลงอันวุ่นวายของโลก และมุ่งสู่ความหลุดพ้นจากทุกข์ตามแนวทางพุทธธรรม คือ มรรค ผล และนิพพาน"
   ],
-  "teacherEyebrow": "คำแนะนำจากครูผู้สอน",
-  "teacherHeading": "การฝึกปฏิบัติภายใต้คำแนะนำของครูวิปัสสนา",
-  "teacherParagraph": "ศูนย์แห่งนี้ดำเนินงานภายใต้การดูแลของครูวิปัสสนาประจำศูนย์ ผู้มีประสบการณ์ยาวนานทั้งด้านการปฏิบัติสมาธิและการสอนสมถะ (การฝึกจิตให้สงบตั้งมั่น) และวิปัสสนา (การเจริญปัญญาเห็นตามความเป็นจริง)",
-  "teacherRole": "ครูวิปัสสนาประจำศูนย์",
-  "teacherSymbol": "☼",
-  "boardEyebrow": "คณะกรรมการศูนย์",
-  "boardHeading": "ผู้ร่วมดูแลศูนย์",
+  "teacherEyebrow": "ครูผู้สอนของเรา",
+  "teacherHeading": "คำแนะนำตามแนวทางเถรวาท",
+  "teachers": [
+    {
+      "name": "Ajahn Ritthi Thirajitto",
+      "bio": "Atammayatarama ระบุว่า Ajahn Ritthi เป็นเจ้าอาวาสของวัด และกล่าวถึงการทำงานของท่านในสภาคณะสงฆ์ไทยในสหรัฐฯ ท่านบรรพชาเป็นสามเณรเมื่ออายุ 14 ปี และอุทิศตนศึกษาสืบทอดและเผยแผ่พระพุทธศาสนามานานกว่าสี่ทศวรรษ ปัจจุบันท่านดูแลชุมชนพุทธศาสนิกชนหลากหลายเชื้อชาติในเขต Greater Seattle รัฐบริติชโคลัมเบีย และประเทศไทย",
+      "image": "/images/ajahn-ritthi.webp",
+      "imageAlt": "Ajahn Ritthi Thirajitto",
+      "sourceLabel": "แหล่งที่มาของประวัติและภาพ: Atammayatarama Buddhist Monastery",
+      "sourceUrl": "https://www.atamma.org/people/ajahn-ritthi/"
+    },
+    {
+      "name": "Phra Ajahn Palad Jackris",
+      "bio": "ประวัติของ Phra Ajahn Palad Jackris บนเว็บไซต์ Atammayatarama ระบุว่าท่านเป็นบุคคลเดียวกับ Ajahn George และเกิดที่จังหวัดพระนครศรีอยุธยา ท่านศึกษาด้านเภสัชศาสตร์ที่ Gujarat University และฝึกเป็นอาจารย์สอนสมาธิที่ Rishikesh Hermitage ในปี 1987 ต่อมาศึกษาระดับปริญญาโทด้านการพัฒนาสังคมที่ Colorado University เว็บไซต์ยังระบุว่าท่านเป็นนักธรรมชั้นสูง และสอนวิปัสสนาในสหรัฐฯ และประเทศไทยมา 27 ปี",
+      "imageAlt": "",
+      "sourceLabel": "แหล่งที่มาของประวัติ: Atammayatarama Buddhist Monastery",
+      "sourceUrl": "https://www.atamma.org/people/phra-ajahn-palad-jackris/"
+    }
+  ],
+  "boardHeading": "คณะกรรมการ",
   "boardMembers": [
-    { "role": "กรรมการ", "symbol": "❋" },
-    { "role": "กรรมการ", "symbol": "◌" },
-    { "role": "กรรมการ", "symbol": "✿" }
+    { "name": "Venerable Ritthi Thirajitto", "title": "ประธาน" },
+    { "name": "Venerable Jackris Thanawaro", "title": "รองประธาน (1)" },
+    { "name": "Anuchit Tipasatien", "title": "รองประธาน (2)" },
+    { "name": "Teeetiporn Chamchun", "title": "เลขานุการ" },
+    { "name": "Sirilak Campbell", "title": "เหรัญญิก" },
+    { "name": "Suttida Hill", "title": "ผู้ช่วยเลขานุการ" }
   ]
 }
