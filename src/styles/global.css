@@ -63,6 +63,8 @@ html[lang="th"] .hero h1,html[lang="th"] .page-hero h1{line-height:1.35;letter-s
 .board-section h2{font-size:30px;margin-bottom:18px}
 .board-list{max-width:850px;list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
 .board-list li{display:flex;justify-content:space-between;gap:24px;padding:13px 2px;border-bottom:1px solid var(--line);font-size:14px}
+.faq-item ul{margin:10px 0 4px;padding-left:22px;color:#657064;font-size:12px;line-height:1.8}
+.faq-item li{margin:5px 0}
 @media(max-width:800px){.teacher-profile{grid-template-columns:1fr;gap:17px;padding:16px}.teacher-photo{width:min(100%,260px);height:280px}.board-list li{align-items:flex-start;flex-direction:column;gap:2px}}
 .temple{z-index:2}
 .art-caption{z-index:3}
