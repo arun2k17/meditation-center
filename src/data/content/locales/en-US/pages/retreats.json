@@ -4,30 +4,11 @@
   "eyebrow": "Retreats at Northwest",
   "headingFirst": "Time away for",
   "headingSecond": "quiet reflection.",
-  "introduction": "We are planning a Buddhist meditation retreat program. The dates below are sample proposals for review.",
-  "scheduleEyebrow": "Upcoming Retreats",
-  "retreatPrefix": "Proposed",
-  "months": [
-    {
-      "name": "December 2026",
-      "retreats": [
-        { "format": "Short retreat", "start": "2026-12-04", "startLabel": "Fri, Dec 4", "end": "2026-12-06", "endLabel": "Sun, Dec 6", "length": "3 days", "note": "Location, arrival details, and registration to be confirmed." },
-        { "format": "Long retreat", "start": "2026-12-18", "startLabel": "Fri, Dec 18", "end": "2026-12-22", "endLabel": "Tue, Dec 22", "length": "5 days", "note": "Location, arrival details, and registration to be confirmed." }
-      ]
-    },
-    {
-      "name": "January 2027",
-      "retreats": [
-        { "format": "Short retreat", "start": "2027-01-08", "startLabel": "Fri, Jan 8", "end": "2027-01-10", "endLabel": "Sun, Jan 10", "length": "3 days", "note": "Location, arrival details, and registration to be confirmed." },
-        { "format": "Long retreat", "start": "2027-01-22", "startLabel": "Fri, Jan 22", "end": "2027-01-26", "endLabel": "Tue, Jan 26", "length": "5 days", "note": "Location, arrival details, and registration to be confirmed." }
-      ]
-    }
-  ],
+  "introduction": "A retreat is currently being planned and will be announced soon.",
   "registration": {
     "eyebrow": "Interested in attending?",
-    "heading": "Join us for a retreat.",
-    "text": "Contact the center for registration details and information about your visit.",
-    "link": "Email about retreats",
+    "heading": "Interested in the retreat?",
+    "text": "If you are interested, write to us at the email address below.",
     "subject": "Retreat registration"
   },
   "faqLink": "Read retreat FAQ"

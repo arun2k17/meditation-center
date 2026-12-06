@@ -10,19 +10,6 @@ const registrationEmail = `mailto:${site.contact.email}?subject=${encodeURICompo
 <BaseLayout locale={locale} title={retreats.title} description={retreats.description}>
   <section class="page-hero"><FloralAccent /><p class="eyebrow">{retreats.eyebrow}</p><h1>{retreats.headingFirst}<br /><em>{retreats.headingSecond}</em></h1><p>{retreats.introduction}</p></section>
 
-  <section class="section-wrap retreat-page-section">
-    <div class="section-title-row"><h2>{retreats.scheduleEyebrow}</h2></div>
-    {retreats.months.map((month) => <section class="retreat-month" aria-labelledby={`month-${month.name.replaceAll(' ', '-')}`}>
-      <h3 id={`month-${month.name.replaceAll(' ', '-')}`}>{month.name}</h3>
-      <div class="upcoming-retreats">{month.retreats.map((retreat) => <article class="upcoming-retreat-card">
-        <p class="retreat-card-kicker"><span aria-hidden="true">✿</span> {retreats.retreatPrefix} · {retreat.format}</p>
-        <p class="retreat-date"><time datetime={retreat.start}>{retreat.startLabel}</time><span aria-hidden="true"> — </span><time datetime={retreat.end}>{retreat.endLabel}</time></p>
-        <p class="retreat-length">{retreat.length}</p>
-        <p class="retreat-card-note">{retreat.note}</p>
-      </article>)}</div>
-    </section>)}
-  </section>
-
-  <section class="retreat-banner" style={`--retreat-image: url('${withBase('/images/retreat-grounds.jpg')}')`}><div class="section-wrap retreat-inner"><div><p class="eyebrow">{retreats.registration.eyebrow}</p><h2>{retreats.registration.heading}</h2><p>{retreats.registration.text}</p></div><a class="button button-light" href={registrationEmail}>{retreats.registration.link} <span aria-hidden="true">↗</span></a></div></section>
+  <section class="retreat-banner" style={`--retreat-image: url('${withBase('/images/retreat-grounds.jpg')}')`}><div class="section-wrap retreat-inner"><div><p class="eyebrow">{retreats.registration.eyebrow}</p><h2>{retreats.registration.heading}</h2><p>{retreats.registration.text}</p></div><a class="button button-light" href={registrationEmail}>{site.contact.email} <span aria-hidden="true">↗</span></a></div></section>
   <section class="section-wrap signup-note" id="signup"><a class="text-link" href={withLocale('/faq', locale)}>{retreats.faqLink} →</a></section>
 </BaseLayout>
