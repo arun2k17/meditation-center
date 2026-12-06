@@ -34,8 +34,8 @@ const languageSwitchHref = withBase(alternatePath.endsWith('/') ? alternatePath 
       '@type': 'NGO',
       name: site.name,
       description: site.tagline,
-      email: [site.contact.email, ...(site.contact.additionalEmails ?? [])],
-      telephone: site.contact.phoneHref,
+      email: [site.contact.email, ...site.contact.people.map((person) => person.email)],
+      telephone: [site.contact.phoneHref, ...site.contact.people.map((person) => person.phoneHref)],
       address: { '@type': 'PostalAddress', streetAddress: site.location.streetAddress, addressLocality: site.location.city, addressRegion: site.location.regionCode, postalCode: site.location.postalCode, addressCountry: site.location.countryCode },
       sameAs: [site.contact.facebook],
     })} />

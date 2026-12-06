@@ -8,9 +8,12 @@
   "location": { "streetAddress": "1788 Matz Road", "city": "Ferndale", "region": "Washington", "regionCode": "WA", "postalCode": "98248", "countryCode": "US" },
   "contact": {
     "email": "nwmeditationcenter@gmail.com",
-    "additionalEmails": ["jackrisk@hotmail.com"],
     "phone": "360 933 1878",
     "phoneHref": "+13609331878",
+    "people": [
+      { "name": "Ajahn Ritthi", "email": "ritthi@yahoo.com", "phone": "(425) 773-1789", "phoneHref": "+14257731789" },
+      { "name": "Ajahn George", "email": "jackrisk@hotmail.com", "phone": "206 228 5674", "phoneHref": "+12062285674" }
+    ],
     "facebook": "https://www.facebook.com/NWmeditationcenter",
     "facebookLabel": "Follow Northwest Meditation Center on Facebook"
   },

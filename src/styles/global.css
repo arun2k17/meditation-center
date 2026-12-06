@@ -83,3 +83,9 @@ html[lang="th"] .hero h1,html[lang="th"] .page-hero h1{line-height:1.35;letter-s
 .retreat-banner{background-image:radial-gradient(ellipse at 100% 30%,rgba(214,187,135,.16),transparent 38%),linear-gradient(115deg,#344b3d,#405747)}
 .quote-band{background-image:radial-gradient(circle at 50% 0,rgba(201,152,84,.12),transparent 60%),linear-gradient(135deg,#e9e5d8,#e3dfd1)}
 @media(max-width:800px){.hero-floral{right:0;bottom:-24px;width:160px;opacity:.22}.floral-accent{right:0;bottom:-38px;width:135px;opacity:.18}}
+.personal-contacts{margin-top:24px;padding-top:18px;border-top:1px solid var(--line)}
+.personal-contacts>h3{font:500 20px var(--serif);margin:0 0 4px}
+.personal-contact{padding:12px 0;border-bottom:1px solid var(--line)}
+.personal-contact h4{font:500 16px var(--serif);margin:0}
+.personal-contact .contact-list{margin:6px 0 0}
+.personal-contact .contact-list>div{padding:6px 0}
