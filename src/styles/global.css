@@ -65,6 +65,15 @@ html[lang="th"] .hero h1,html[lang="th"] .page-hero h1{line-height:1.35;letter-s
 .board-list li{display:flex;justify-content:space-between;gap:24px;padding:13px 2px;border-bottom:1px solid var(--line);font-size:14px}
 .faq-item ul{margin:10px 0 4px;padding-left:22px;color:#657064;font-size:12px;line-height:1.8}
 .faq-item li{margin:5px 0}
+.faq-guidance{display:grid;grid-template-columns:1.4fr .8fr;gap:22px;padding-top:0;padding-bottom:70px}
+.faq-guidance-card{padding:28px 32px;background:var(--paper);border:1px solid var(--line)}
+.faq-guidance-card .eyebrow{margin-bottom:10px}
+.faq-guidance-card h3{margin:22px 0 8px;font:500 19px var(--serif);color:var(--ink)}
+.faq-guidance-card p,.faq-guidance-card li{font-size:13px;line-height:1.8;color:#657064}
+.faq-guidance-card ul{margin:8px 0 0;padding-left:20px}
+.faq-guidance-card li{margin:5px 0}
+.faq-prohibited ul{margin-top:20px}
+@media(max-width:800px){.faq-guidance{grid-template-columns:1fr;padding-bottom:48px}.faq-guidance-card{padding:24px}}
 @media(max-width:800px){.teacher-profile{grid-template-columns:1fr;gap:17px;padding:16px}.teacher-photo{width:min(100%,260px);height:280px}.board-list li{align-items:flex-start;flex-direction:column;gap:2px}}
 .temple{z-index:2}
 .art-caption{z-index:3}

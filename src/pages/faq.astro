@@ -9,5 +9,20 @@ const { pages: { faq } } = getContent(locale);
 <BaseLayout locale={locale} title={faq.title} description={faq.description}>
   <section class="page-hero"><FloralAccent /><p class="eyebrow">{faq.eyebrow}</p><h1>{faq.headingFirst}<br /><em>{faq.headingSecond}</em></h1><p>{faq.introduction}</p></section>
   <section class="section-wrap faq-section"><div class="faq-intro"><p class="eyebrow">{faq.listEyebrow}</p><h2>{faq.listHeading}</h2><p>{faq.listIntroduction}</p></div><div class="faq-list">{faq.questions.map((item) => <details class="faq-item"><summary>{item.question}</summary><p>{item.answer}</p>{item.rules && <ul>{item.rules.map((rule) => <li><strong>{rule.title}: </strong>{rule.text}</li>)}</ul>}</details>)}</div></section>
+  <section class="section-wrap faq-guidance">
+    <article class="faq-guidance-card">
+      <p class="eyebrow">{faq.packingSection.heading}</p>
+      <p>{faq.packingSection.note}</p>
+      <h3>{faq.packingSection.providedHeading}</h3>
+      <ul>{faq.packingSection.providedItems.map((item) => <li>{item}</li>)}</ul>
+      <h3>{faq.packingSection.availableHeading}</h3>
+      <ul>{faq.packingSection.availableItems.map((item) => <li>{item}</li>)}</ul>
+    </article>
+    <article class="faq-guidance-card faq-prohibited">
+      <p class="eyebrow">{faq.prohibitedSection.heading}</p>
+      <ul>{faq.prohibitedSection.items.map((item) => <li>{item}</li>)}</ul>
+      <p>{faq.prohibitedSection.note}</p>
+    </article>
+  </section>
   <section class="faq-contact"><div><p class="eyebrow">{faq.contactEyebrow}</p><h2>{faq.contactHeading}</h2></div><a class="button button-dark" href={withLocale('/contact', locale)}>{faq.contactLink} <span aria-hidden="true">→</span></a></section>
 </BaseLayout>

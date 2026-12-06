@@ -8,13 +8,22 @@
   "listEyebrow": "Frequently asked questions",
   "listHeading": "What to know",
   "listIntroduction": "Please review these guidelines as you prepare for the retreat.",
+  "packingSection": {
+    "heading": "What to pack for the retreat",
+    "note": "Wear white only; a suit will be provided.",
+    "providedHeading": "Provided by the center",
+    "providedItems": ["Lodging", "Light breakfast and lunch; dinner is not served", "Utensils and toiletries"],
+    "availableHeading": "Available on site",
+    "availableItems": ["Lockers for valuables", "Plenty of parking", "Day care for young children with advance notice"]
+  },
+  "prohibitedSection": {
+    "heading": "What is not allowed",
+    "note": "These items are not allowed on the premises.",
+    "items": ["Weapons", "Guns", "Drugs"]
+  },
   "questions": [
-    { "question": "Who can attend a retreat?", "answer": "The center welcomes people interested in Buddhist meditation. Contact the center with questions about accessibility or participation." },
     { "question": "Do I need to register?", "answer": "Registration arrangements have not been set yet. The retreat page will share registration information when available." },
     { "question": "Is this a silent retreat?", "answer": "Yes. This is strictly a silent retreat." },
-    { "question": "What is the dress code?", "answer": "Please wear white only. A suit will be provided." },
-    { "question": "Are lodging and meals included?", "answer": "Lodging is included. A light breakfast and lunch are served; dinner is not served." },
-    { "question": "What items are provided?", "answer": "Utensils and toiletries will be provided. Lockers are available for keeping valuables." },
     { "question": "Can I use my phone during the retreat?", "answer": "No. Phones are not allowed during the retreat." },
     {
       "question": "What are the eight precepts?",
@@ -30,11 +39,9 @@
         { "title": "No high or luxurious seats or beds", "text": "Refrain from sitting or lying on high, large, or plush beds and seats to encourage humility and simplicity." }
       ]
     },
-    { "question": "Is parking available?", "answer": "There is plenty of parking space on site." },
     { "question": "How many participants can attend?", "answer": "Each retreat is limited to a maximum of 15 students." },
-    { "question": "Are weapons or drugs allowed on site?", "answer": "No. Weapons and drugs are not allowed on the premises." },
     { "question": "Do I need to be physically and mentally fit?", "answer": "Participants should be physically and mentally fit for the retreat." },
-    { "question": "Is childcare or pet care available?", "answer": "Day care for young children will be provided with advance notice. Pet care is not provided." },
+    { "question": "Is pet care available?", "answer": "Pet care is not provided." },
     { "question": "Is there a fee?", "answer": "Fees and any donation guidance are still under consideration. The final details will be shown before registration." },
     { "question": "How do I ask a question?", "answer": "Use the contact information on the Contact page." }
   ],
